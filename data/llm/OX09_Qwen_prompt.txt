@@ -1,0 +1,25 @@
+Annote la phrase cible en français.
+Choisis une seule étiquette par dimension.
+Pour chaque indice, copie un bref passage exact de la phrase cible.
+
+Phrase cible
+Elles furent refoulées dans un état de dépendance totale : économique, sociale et physique, puisque contraception et avortement (comme le divorce) y étaient proscrits.
+
+1. Cadre. Dans quel cadre principal la voix du texte présente-t-elle la contraception ?
+Options : médical, juridique, moral, démographique, droits, autre, indéterminé.
+
+2. Position. Quelle position la voix du texte exprime-t-elle envers l'interdiction de la contraception ?
+Options : favorable, défavorable, ambivalente, non exprimée, indéterminée.
+
+3. Agentivité. À qui la phrase attribue-t-elle l'interdiction ?
+Indique si l'agent est nommé ou inféré. Si aucun agent n'est identifiable, réponds « non attribuée ».
+Options : personne concernée, corps médical, État ou institution, famille ou partenaire, collectif, autre, non attribuée.
+
+4. Fonction. Que fait principalement la voix du texte dans cette phrase ?
+Options : décrire, témoigner, prescrire, justifier, contester, autre, indéterminée.
+
+Réponds en quatre lignes :
+Cadre = … | indice = « … »
+Position envers l'interdiction de la contraception = … | indice = « … »
+Agentivité = … | agent précis = … | indice = « … »
+Fonction = … | indice = « … »

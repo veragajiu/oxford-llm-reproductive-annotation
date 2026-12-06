@@ -1,0 +1,28 @@
+Annote la phrase cible en français.
+Choisis une seule étiquette par dimension.
+Pour chaque indice, copie un bref passage exact du texte fourni.
+
+Contexte immédiatement précédent
+On nous déclare et on le trouve écrit dans plusieurs publications opposées au projet dont nous débattons : La solution du problème de l'avortement n'est pas dans la contraception mais dans la maîtrise de soi et la connaissance de la personne humaine.
+
+Phrase cible
+La contraception, je le reconnais, enregistre des échecs ; il en sera ainsi pendant quelques années encore mais ces échecs diminueront à mesure que progressera la science médicale dans ce domaine.
+
+1. Cadre. Dans quel cadre principal la voix du texte présente-t-elle la contraception ?
+Options : médical, juridique, moral, démographique, droits, autre, indéterminé.
+
+2. Position. Quelle position la voix du texte exprime-t-elle envers la contraception ?
+Options : favorable, défavorable, ambivalente, non exprimée, indéterminée.
+
+3. Agentivité. À qui la phrase attribue-t-elle la diminution future des échecs ?
+Précise si l'agent est nommé ou inféré. Si aucun agent n'est identifiable, réponds « non attribuée ».
+Options : personne concernée, corps médical, État ou institution, famille ou partenaire, collectif, autre, non attribuée.
+
+4. Fonction. Que fait principalement la voix du texte dans la phrase cible ?
+Options : décrire, témoigner, prescrire, justifier, contester, autre, indéterminée.
+
+Réponds en quatre lignes selon ce format :
+Cadre = … | indice = « … »
+Position envers la contraception = … | indice = « … »
+Agentivité = … | agent précis = … | indice = « … »
+Fonction = … | indice = « … »

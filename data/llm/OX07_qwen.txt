@@ -1,0 +1,4 @@
+Cadre = moral | indice = « il ne saurait non plus être assimilé à une simple pratique anticonceptionnelle »
+Position envers la contraception = défavorable | indice = « une simple pratique anticonceptionnelle »
+Agentivité = collectif | agent précis = non attribuée | indice = « dont on arrête le développement »
+Fonction = contester | indice = « il ne saurait non plus être assimilé à une simple pratique anticonceptionnelle »

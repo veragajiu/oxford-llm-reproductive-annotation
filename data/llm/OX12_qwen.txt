@@ -1,0 +1,4 @@
+Cadre = démographique | indice = « nombre de celles qui militèrent pour la contraception »
+Position envers la contraception = favorable | indice = « nombre de celles qui militèrent pour la contraception et le droit à l’avortement »
+Agentivité = collectif | autre = collectif | indice = « nombre de celles qui militèrent pour la contraception et le droit à l’avortement »
+Fonction = décrire | indice = « militèrent pour la contraception et le droit à l’avortement »

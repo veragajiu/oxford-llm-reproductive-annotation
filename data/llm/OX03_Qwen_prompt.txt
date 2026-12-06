@@ -1,0 +1,22 @@
+Annote la phrase cible en français. Pour chaque dimension, choisis une seule étiquette parmi les options proposées et cite un bref indice copié exactement dans la phrase.
+
+Phrase cible
+Au cours de ce long et minutieux travail d'études des propositions de loi que j'ai l'honneur de rapporter, j'ai entendu de nombreuses femmes et j'ai reçu de nombreuses lettres de femmes retraçant leurs drames lamentables, la recherche d'un médecin « compréhensif », puis, au fil des jours, l'affolement, les demandes pour obtenir une « bonne adresse » et finalement l'avortement clandestin chez une matrone qui faisait payer cher ses « services » ou, pour les moins fortunées, le fonds du désespoir.
+
+1. Cadre. Dans quel cadre principal l’orateur présente-t-il l’avortement clandestin ?
+Options : médical, juridique, moral, démographique, droits, autre, indéterminé.
+
+2. Position. Quelle position l’orateur exprime-t-il envers l’avortement clandestin ? Tiens compte du fait qu’il rapporte les expériences des femmes.
+Options : favorable, défavorable, ambivalente, non exprimée, indéterminée.
+
+3. Agentivité. À qui la phrase attribue-t-elle la recherche d’un médecin « compréhensif » ou d’une « bonne adresse » ? Précise l’agent et indique s’il est nommé ou inféré.
+Options : personne concernée, corps médical, État ou institution, famille ou partenaire, collectif, autre, non attribuée.
+
+4. Fonction. Que fait principalement l’orateur dans l’ensemble de cette phrase, lorsqu’il évoque les lettres reçues et raconte le parcours des femmes ?
+Options : décrire, témoigner, prescrire, justifier, contester, autre, indéterminée.
+
+Réponds en quatre lignes selon ce format :
+Cadre = … | indice = « … »
+Position envers l’avortement clandestin = … | indice = « … »
+Agentivité = … | agent précis = … | indice = « … »
+Fonction = … | indice = « … »

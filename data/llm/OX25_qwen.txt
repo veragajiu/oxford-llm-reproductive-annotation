@@ -1,0 +1,4 @@
+re = moral | indice = « Tendre à supprimer les bases religieuses de la morale »
+Position envers le fait d'empêcher la procréation = défavorable | indice = « empêcher »
+Agentivité = personne concernée | agent précis = personnes tarés par l’immoralité | indice = « personnes tarés par l’immoralité »
+Fonction = prescrire | indice = « empêcher »

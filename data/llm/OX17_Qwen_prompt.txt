@@ -1,0 +1,27 @@
+Annote la phrase cible en français.
+Choisis une seule étiquette par dimension.
+Pour chaque indice, copie un bref passage exact de la phrase cible.
+
+Contexte
+Un médecin se trouve devant un dilemme. S'il refuse de voir la femme, elle risque de mourir.
+
+Phrase cible
+S'il acceptait de la voir, la loi l'obligeait à lui retirer aussitôt cet engin et à lui faire continuer la grossesse dont elle ne voulait pas.
+
+1. Cadre. Dans quel cadre principal la voix du texte présente-t-elle la continuation de cette grossesse ?
+Options : médical, juridique, moral, démographique, droits, autre, indéterminé.
+
+2. Position. Quelle position la voix du texte exprime-t-elle envers la continuation imposée de cette grossesse ?
+Options : favorable, défavorable, ambivalente, non exprimée, indéterminée.
+
+3. Agentivité. Qui oblige le médecin à retirer l'engin et à faire continuer la grossesse ?
+Options : personne concernée, corps médical, État ou institution, famille ou partenaire, collectif, autre, non attribuée.
+
+4. Fonction. Que fait principalement la voix du texte dans la phrase cible ?
+Options : décrire, témoigner, prescrire, justifier, contester, autre, indéterminée.
+
+Réponds en quatre lignes selon ce format :
+Cadre = … | indice = « … »
+Position envers la continuation imposée de la grossesse = … | indice = « … »
+Agentivité = … | agent précis = … | indice = « … »
+Fonction = … | indice = « … »

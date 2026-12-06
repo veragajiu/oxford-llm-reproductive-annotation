@@ -1,0 +1,8 @@
+Cadre = médical | indice = « j'attends un enfant », « enceinte », « grosses[7D[K
+grossesse », « grotesque »
+Position = défavorable | indice = « n'employais aucun des termes qui la dés[3D[K
+désignent », « n'employais », « acceptation d’un futur qui n'aurait pas lie[3D[K
+lieu »
+Agentivité = personne concernée | indice = « j'attaisais »
+Fonction = contester | indice = « n'employais »
+

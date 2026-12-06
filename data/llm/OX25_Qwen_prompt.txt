@@ -1,0 +1,25 @@
+Annote la phrase cible en français.
+Choisis une seule étiquette par dimension.
+Pour chaque indice, copie un bref passage exact de la phrase cible.
+
+Phrase cible
+Tendre à supprimer les bases religieuses de la morale et, parallèlement, empêcher le mariage ou la procréation des individus tarés par l’immoralité, est le fait du même simplisme criminel.
+
+1. Cadre. Dans quel cadre principal la voix du texte présente-t-elle la procréation ?
+Options : médical, juridique, moral, démographique, droits, autre, indéterminé.
+
+2. Position. Quelle position la voix du texte exprime-t-elle envers le fait d'empêcher la procréation des personnes désignées dans la phrase ?
+Options : favorable, défavorable, ambivalente, non exprimée, indéterminée.
+
+3. Agentivité. La phrase identifie-t-elle qui cherche à empêcher cette procréation ?
+Si aucun agent n'est identifiable, réponds « non attribuée ».
+Options : personne concernée, corps médical, État ou institution, famille ou partenaire, collectif, autre, non attribuée.
+
+4. Fonction. Que fait principalement la voix du texte dans cette phrase ?
+Options : décrire, témoigner, prescrire, justifier, contester, autre, indéterminée.
+
+Réponds en quatre lignes selon ce format :
+Cadre = … | indice = « … »
+Position envers le fait d'empêcher la procréation = … | indice = « … »
+Agentivité = … | agent précis = … | indice = « … »
+Fonction = … | indice = « … »

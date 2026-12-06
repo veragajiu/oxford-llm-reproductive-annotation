@@ -1,0 +1,18 @@
+Annote la phrase cible en français. Pour chaque dimension, choisis une seule étiquette parmi les options proposées et cite un bref indice copié exactement dans le texte. Si l’indice vient du contexte, précise « contexte ».
+Contexte précédent
+Effort fait pour réhabiliter la famille, la soutenir, l’aider.
+Phrase cible
+Comme mesures prises citons la lutte contre l’avortement, la lutte entreprise contre les fléaux sociaux destructeurs de la famille, alcoolisme surtout.
+1. Cadre. Dans quel cadre principal la voix citée présente-t-elle la lutte contre l’avortement ?
+Options : médical, juridique, moral, démographique, droits, autre, indéterminé.
+2. Position. Quelle position la voix citée exprime-t-elle envers l’avortement ?
+Options : favorable, défavorable, ambivalente, non exprimée, indéterminée.
+3. Agentivité. À qui la phrase attribue-t-elle l’action de mener la lutte contre l’avortement ? Précise l’agent qui met en œuvre les mesures et indique s’il est nommé ou inféré. Si l’action n’est attribuée à aucun agent identifiable, indique « non attribuée ».
+Options : personne ou partenaire, collectif, autre, non attribuée.
+4. Fonction. Que fait principalement la voix citée dans la phrase cible ?
+Options : décrire, témoigner, prescrire, justifier, contester, autre, indéterminée.
+Réponds en quatre lignes selon ce format :
+Cadre = … | indice = « … »
+Position envers l’avortement = … | indice = « … »
+Agentivité = … | agent précis = … | indice = « … »
+Fonction = … | indice = « … »

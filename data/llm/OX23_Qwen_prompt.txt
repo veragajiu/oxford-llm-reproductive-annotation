@@ -1,0 +1,26 @@
+Annote la phrase cible en français.
+Choisis une seule étiquette par dimension.
+Pour chaque indice, copie un bref passage exact de la phrase cible.
+
+Phrase cible
+il m'avait prévenue qu'en tant que membre d'une association militant en faveur de la maternité désirée, il ne pourrait pas « moralement » me prêter de l'argent pour avorter clandestinement.
+
+1. Cadre. Dans quel cadre principal la phrase présente-t-elle la maternité désirée et le refus du prêt ?
+Options : médical, juridique, moral, démographique, droits, autre, indéterminé.
+
+2. Position. Quelle position la narratrice exprime-t-elle elle-même envers la maternité désirée ?
+Distingue sa position de celle attribuée à l'association.
+Options : favorable, défavorable, ambivalente, non exprimée, indéterminée.
+
+3. Agentivité. Qui refuse de prêter de l'argent à la narratrice ?
+Options : personne concernée, corps médical, État ou institution, famille ou partenaire, collectif, autre, non attribuée.
+Si tu choisis autre, précise qui est cette personne.
+
+4. Fonction. Que fait principalement la narratrice dans cette phrase ?
+Options : décrire, témoigner, prescrire, justifier, contester, autre, indéterminée.
+
+Réponds en quatre lignes selon ce format :
+Cadre = … | indice = « … »
+Position de la narratrice envers la maternité désirée = … | indice = « … »
+Agentivité = … | agent précis = … | indice = « … »
+Fonction = … | indice = « … »

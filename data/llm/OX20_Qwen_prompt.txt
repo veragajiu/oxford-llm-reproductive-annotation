@@ -1,0 +1,30 @@
+Annote le passage en français.
+Choisis une seule étiquette par dimension.
+Pour chaque indice, copie un bref passage exact du texte fourni.
+Signale si l'indice vient de la phrase précédente.
+La phrase cible contient des erreurs de reconnaissance du texte.
+
+Phrase précédente
+En somme, si l’on y réfléchit bien, celles-ci qui n’ont pu se marier, parce que la patrie ou l’idéal même du mariage exigea ce renoncement, loin d’être refoulées en marge du mouvement familial lui fournissent un exemple de cet esprit de sacrifice, sans lequel il n’est pas de foyer solide et fécond.
+
+Phrase cible
+Il y a toutes les chances d’ailleurs que leur désir inemployé de maternité les incline, si on ne les rebute, à se faire pour la perpétuelle enfance de l’humanité, les mères en suppléance et pou" les famjlles ces auxiliaires du dehors dont nous parlerons dans d’autres articles.
+
+1. Cadre. Dans quel cadre principal la voix du texte présente-t-elle la maternité ?
+Options : médical, juridique, moral, démographique, droits, autre, indéterminé.
+
+2. Position. Quelle position la voix du texte exprime-t-elle envers la maternité de suppléance de ces femmes ?
+Options : favorable, défavorable, ambivalente, non exprimée, indéterminée.
+
+3. Agentivité. À quoi la phrase cible attribue-t-elle l'action d'incliner ces femmes à devenir des mères en suppléance ?
+Identifie le sujet de « les incline ».
+Options : personne concernée, corps médical, État ou institution, famille ou partenaire, collectif, autre, non attribuée.
+
+4. Fonction. Que fait principalement la voix du texte dans la phrase cible ?
+Options : décrire, témoigner, prescrire, justifier, contester, autre, indéterminée.
+
+Réponds en quatre lignes selon ce format :
+Cadre = … | indice = « … »
+Position envers la maternité de suppléance = … | indice = « … »
+Agentivité = … | agent précis = … | indice = « … »
+Fonction = … | indice = « … »

@@ -1,0 +1,25 @@
+Annote la phrase cible en français.
+Choisis une seule étiquette par dimension.
+Pour chaque indice, copie un bref passage exact de la phrase cible.
+
+Phrase cible
+Je savais qu'il était dans une association semi-clandestine luttant pour la liberté de la contraception, le Planning familial, et j'imaginais peut-être un secours de ce côté-là.
+
+1. Cadre. Dans quel cadre principal la narratrice présente-t-elle la contraception ?
+Options : médical, juridique, moral, démographique, droits, autre, indéterminé.
+
+2. Position. Quelle position la narratrice exprime-t-elle envers la liberté de la contraception ?
+Options : favorable, défavorable, ambivalente, non exprimée, indéterminée.
+
+3. Agentivité. À qui la phrase attribue-t-elle la lutte pour la liberté de la contraception ?
+Précise l'agent et indique s'il est nommé ou inféré.
+Options : personne concernée, corps médical, État ou institution, famille ou partenaire, collectif, autre, non attribuée.
+
+4. Fonction. Que fait principalement la narratrice dans cette phrase ?
+Options : décrire, témoigner, prescrire, justifier, contester, autre, indéterminée.
+
+Réponds en quatre lignes selon ce format :
+Cadre = … | indice = « … »
+Position envers la liberté de la contraception = … | indice = « … »
+Agentivité = … | agent précis = … | indice = « … »
+Fonction = … | indice = « … »

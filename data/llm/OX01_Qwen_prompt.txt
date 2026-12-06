@@ -1,0 +1,17 @@
+Annote la phrase cible en français. Pour chaque dimension, choisis une seule étiquette parmi les options proposées et cite un bref indice copié exactement dans la phrase.
+Phrase cible
+Ces peines sont loin d'être en proportion «avec la gravité du crime commis, sans doute parce que la conviction que l'avortement est un infanticide n'a pas encore été assez affermie.
+1. Cadre. Dans quel cadre principal la voix du texte présente-t-elle l'avortement ?
+Options : médical, juridique, moral, démographique, droits, autre, indéterminé.
+2. Position. Quelle position la voix du texte exprime-t-elle envers l'avortement ?
+Options : favorable, défavorable, ambivalente, non exprimée, indéterminée.
+3. Agentivité. À qui ou à quoi la phrase attribue-t-elle l'action de renforcer la conviction évoquée ? Précise l'agent et indique s'il est nommé ou inféré. Si l'action n'est attribuée à aucun agent identifiable, indique « non attribuée ».
+Options : personne concernée, corps médical, État ou institution, famille ou partenaire, collectif, autre, non attribuée.
+4. Fonction. Que fait principalement la voix du texte
+en mettant en relation les peines, la gravité du crime et la conviction évoquée ?
+Options : décrire, témoigner, prescrire, justifier, contester, autre, indéterminée.
+Réponds en quatre lignes selon ce format :
+Cadre = … | indice = « … »
+Position envers l'avortement = … | indice = « … »
+Agentivité = … | agent précis = … | indice = « … »
+Fonction = … | indice = « … »

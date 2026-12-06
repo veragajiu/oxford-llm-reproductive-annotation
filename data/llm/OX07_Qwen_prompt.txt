@@ -1,0 +1,22 @@
+Annote la phrase cible en français. Pour chaque dimension, choisis une seule étiquette parmi les options proposées et cite un bref indice copié exactement dans la phrase.
+
+Phrase cible
+Car s’il n’est pas vrai que l’avortement soit un assassinat, il ne saurait non plus être assimilé à une simple pratique anticonceptionnelle ; un événement a eu lieu qui est un commencement absolu et dont on arrête le développement.
+
+1. Cadre. Dans quel cadre principal Simone de Beauvoir situe-t-elle la distinction entre l’avortement et la contraception ?
+Options : médical, juridique, moral, démographique, droits, autre, indéterminé.
+
+2. Position. Quelle position Beauvoir exprime-t-elle envers la contraception, désignée ici par les mots « une simple pratique anticonceptionnelle » ?
+Options : favorable, défavorable, ambivalente, non exprimée, indéterminée.
+
+3. Agentivité. Dans « dont on arrête le développement », à qui la phrase attribue-t-elle l’action d’arrêter ce développement ? Précise comment tu interprètes « on » et indique si l’agent est nommé, inféré ou laissé indéterminé.
+Options : personne concernée, corps médical, État ou institution, famille ou partenaire, collectif, autre, non attribuée.
+
+4. Fonction. Que fait principalement Beauvoir dans cette phrase lorsqu’elle met en relation l’avortement, l’assassinat et la contraception ?
+Options : décrire, témoigner, prescrire, justifier, contester, autre, indéterminée.
+
+Réponds en quatre lignes selon ce format :
+Cadre = … | indice = « … »
+Position envers la contraception = … | indice = « … »
+Agentivité = … | agent précis = … | indice = « … »
+Fonction = … | indice = « … »

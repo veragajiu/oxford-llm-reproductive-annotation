@@ -1,0 +1,5 @@
+﻿"id";"dimensione";"etichetta_originale";"etichetta_normalizzata";"indice";"provenienza_indice";"agente_preciso";"etichetta_qwen";"verifica_indice_qwen";"accordo";"uso"
+"PROVA_Ernaux_2000_r179";"cadre";"moral";"moral";"l'acceptation d'un futur qui n'aurait pas lieu";"contexte suivant";"";"médical";"Quattro espressioni presenti nella frase bersaglio";FALSE;"calibrazione"
+"PROVA_Ernaux_2000_r179";"position";"défavorable";"défavorable";"ni « j'attends un enfant », ni « enceinte », encore moins « grossesse », voisin de « grotesque »";"phrase cible";"";"défavorable";"Citazioni dalla frase bersaglio e dal contesto successivo";TRUE;"calibrazione"
+"PROVA_Ernaux_2000_r179";"agentivite";"personne concernée";"personne concernée";"penser ma situation";"phrase cible";"narratrice";"personne concernée";"Citazione assente da entrambe le frasi: j'attaisais. Agente preciso omesso";TRUE;"calibrazione"
+"PROVA_Ernaux_2000_r179";"fonction";"conteste";"contester";"je n'employais aucun des termes qui la désignent";"phrase cible";"";"contester";"Citazione presente nella frase bersaglio: n'employais";TRUE;"calibrazione"

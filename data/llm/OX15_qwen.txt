@@ -1,0 +1,4 @@
+Cadre = juridique | indice = « Mon insertion économique, par exemple, ne sera plus fonction du hasard dramatique de la grossesse-accident et de son corollaire, l'avortement clandestin. »
+Position envers la grossesse-accident = défavorable | indice = « Mon insertion économique, par exemple, ne sera plus fonction du hasard dramatique de la grossesse-accident et de son corollaire, l'avortement clandestin. »
+Agentivité = personne concernée | agent précis = l'avortement clandestin | indice = « Mon insertion économique, par exemple, ne sera plus fonction du hasard dramatique de la grossesse-accident et de son corollaire, l'avortement clandestin. »
+Fonction = décrire | indice = « Mon insertion économique, par exemple, ne sera plus fonction du hasard dramatique de la grossesse-accident et de son corollaire, l'avortement clandestin. »

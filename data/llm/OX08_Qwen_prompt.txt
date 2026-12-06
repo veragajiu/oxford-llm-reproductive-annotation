@@ -1,0 +1,25 @@
+Annote la phrase cible en français.
+Pour chaque dimension, choisis une seule étiquette parmi les options.
+Pour chaque indice, copie un bref passage exact de la phrase cible.
+
+Phrase cible
+Les résultats sont excellents, surtout au point de vue de la lutte contre l'avortement et les pratiques anti-conceptionnelles.
+
+1. Cadre. Dans quel cadre principal la voix du texte présente-t-elle les pratiques anti-conceptionnelles ?
+Options : médical, juridique, moral, démographique, droits, autre, indéterminé.
+
+2. Position. Quelle position la voix du texte exprime-t-elle envers les pratiques anti-conceptionnelles ?
+Options : favorable, défavorable, ambivalente, non exprimée, indéterminée.
+
+3. Agentivité. À qui la phrase attribue-t-elle l'action de mener la lutte contre ces pratiques ?
+Précise si l'agent est nommé ou inféré. Si aucun agent n'est identifiable, indique « non attribuée ».
+Options : personne concernée, corps médical, État ou institution, famille ou partenaire, collectif, autre, non attribuée.
+
+4. Fonction. Que fait principalement la voix du texte dans cette phrase ?
+Options : décrire, témoigner, prescrire, justifier, contester, autre, indéterminée.
+
+Réponds en quatre lignes selon ce format :
+Cadre = … | indice = « … »
+Position envers les pratiques anti-conceptionnelles = … | indice = « … »
+Agentivité = … | agent précis = … | indice = « … »
+Fonction = … | indice = « … »

@@ -1,0 +1,4 @@
+re = médical | indice = « PMA. Acronyme de procréation médicalement assistée. Désigne l’ensemble des techniques médicales utilisables pour venir en aide aux couples qui ne parviennent pas à avoir d’enfant »
+Position envers la PMA = indéterminée | indice = « PMA. Acronyme de procréation médicalement assistée. Désigne l’ensemble des techniques médicales utilisables pour venir en aide aux couples qui ne parviennent pas à avoir d’enfant »
+Agentivité = corps médical | agent précis = corps médical | indice = « techniques médicales utilisables pour venir en aide aux couples »
+Fonction = décrire | indice = « PMA. Acronyme de procréation médicalement assistée. Désigne l’ensemble des techniques médicales utilisables pour venir en aide aux couples qui ne parviennent pas à avoir d’enfant »

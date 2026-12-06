@@ -1,0 +1,26 @@
+Annote la phrase cible en français.
+Choisis une seule étiquette par dimension.
+Pour chaque indice, copie un bref passage exact de la phrase cible.
+Distingue ce que la phrase dit explicitement de ce que tu infères.
+
+Phrase cible
+L’activité du Comité National, un moment interrompue pendant les tristes jours de l’occupation, reprit en 1943, avec l’institution des allocations de grossesse et d’intéressantes études, notamment celle de M. Muilliez.
+
+1. Cadre. Dans quel cadre principal la voix du texte présente-t-elle les allocations de grossesse ?
+Options : médical, juridique, moral, démographique, droits, autre, indéterminé.
+
+2. Position. Quelle position la voix du texte exprime-t-elle envers les allocations de grossesse ?
+Options : favorable, défavorable, ambivalente, non exprimée, indéterminée.
+
+3. Agentivité. À qui la phrase attribue-t-elle l'institution des allocations de grossesse ?
+Indique si l'agent est nommé ou inféré. Si aucun agent n'est identifiable, réponds « non attribuée ».
+Options : personne concernée, corps médical, État ou institution, famille ou partenaire, collectif, autre, non attribuée.
+
+4. Fonction. Que fait principalement la voix du texte dans cette phrase ?
+Options : décrire, témoigner, prescrire, justifier, contester, autre, indéterminée.
+
+Réponds en quatre lignes selon ce format :
+Cadre = … | indice = « … »
+Position envers les allocations de grossesse = … | indice = « … »
+Agentivité = … | agent précis = … | indice = « … »
+Fonction = … | indice = « … »

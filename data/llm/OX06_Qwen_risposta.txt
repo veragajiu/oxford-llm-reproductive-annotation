@@ -1,0 +1,5 @@
+Cadre = juridique | indice = « on »
+Position envers l’interdiction d’avorter = indéterminée | indice = « on »
+Agentivité = État ou institution | agent précis = on | indice = « on »
+Fonction = contester | indice = « on »
+

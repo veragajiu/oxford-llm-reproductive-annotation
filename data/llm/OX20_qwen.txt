@@ -1,0 +1,4 @@
+Cadre = démographique | indice = « En somme, celles-ci qui n’ont pu se marier, parce que la patrie ou l’idéal du mariage exige ce renoncement, fournissent un exemple de cet esprit de sacrifice »
+Position envers la maternité de suppléance = défavorable | indice = « Si on ne les rebute, à se faire pour la perpétuelle enfance de l’humanité »
+Agentivité = personne concernée | agent précis = « elles » | indice = « Si on ne les rebute, à se faire pour la perpétuelle enfance de l’humanité »
+Fonction = contester | indice = « Si on ne les rebute, à se faire pour la perpétuelle enfance de l’humanité »

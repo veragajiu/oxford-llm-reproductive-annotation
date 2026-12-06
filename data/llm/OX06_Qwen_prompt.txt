@@ -1,0 +1,25 @@
+Annote la phrase cible en français. Pour chaque dimension, choisis une seule étiquette parmi les options proposées et cite un bref indice copié exactement dans le texte. Si l’indice vient du contexte, précise « contexte ».
+
+Phrase cible
+Et, comme d'habitude, il était impossible de déterminer si l'avortement était interdit parce que c'était mal, ou si c'était mal parce que c'était interdit.
+
+Contexte suivant
+On jugeait par rapport à la loi, on ne jugeait pas la loi.
+
+1. Cadre. Quel cadre principal la narratrice donne-t-elle à l’avortement dans la phrase cible ?
+Options : médical, juridique, moral, démographique, droits, autre, indéterminé.
+
+2. Position. Quelle position la narratrice exprime-t-elle envers l’interdiction d’avorter ? Tiens compte de la personne ou du groupe auquel tu attribues le jugement exprimé par « on ».
+Options : favorable, défavorable, ambivalente, non exprimée, indéterminée.
+
+3. Agentivité. Dans la phrase de contexte, à qui attribues-tu l’acte de juger ? Précise comment tu interprètes « on » et indique si l’agent est nommé ou inféré.
+Options : personne concernée, corps médical, État ou institution, famille ou partenaire, collectif, autre, non attribuée.
+
+4. Fonction. Que fait principalement la narratrice dans la phrase cible ?
+Options : décrire, témoigner, prescrire, justifier, contester, autre, indéterminée.
+
+Réponds en quatre lignes selon ce format :
+Cadre = … | indice = « … »
+Position envers l’interdiction d’avorter = … | indice = « … »
+Agentivité = … | agent précis = … | indice = « … »
+Fonction = … | indice = « … »

@@ -1,0 +1,4 @@
+Cadre = démographique | indice = « association semi-clandestine luttant pour la liberté de la contraception »
+Position envers la liberté de la contraception = favorable | indice = « luttant pour la liberté de la contraception »
+Agentivité = collectif | agent précis = collectif | indice = « association semi-clandestine luttant pour la liberté de la contraception »
+Fonction = décrire | indice = « Je savais qu'il était dans une association semi-clandestine luttant pour la liberté de la contraception »

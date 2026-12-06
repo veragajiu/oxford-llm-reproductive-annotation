@@ -1,0 +1,27 @@
+Annote le passage en français. La phrase précédente sert à comprendre « le ».
+Choisis une seule étiquette par dimension et cite un bref indice exact du passage.
+
+Phrase précédente
+Ces héroïnes étaient toutes, ou presque, lesbiennes.
+
+Phrase cible
+Comme le furent nombre de celles qui militèrent pour la contraception et le droit à l’avortement.
+
+1. Cadre. Dans quel cadre la voix du texte présente-t-elle la contraception ?
+Options : médical, juridique, moral, démographique, droits, autre, indéterminé.
+
+2. Position. Quelle position la voix de l'autrice exprime-t-elle envers la contraception ?
+Distingue la position de l'autrice de celle des militantes mentionnées.
+Options : favorable, défavorable, ambivalente, non exprimée, indéterminée.
+
+3. Agentivité. Qui milite pour la contraception ?
+Options : personne concernée, corps médical, État ou institution, famille ou partenaire, collectif, autre, non attribuée.
+
+4. Fonction. Que fait principalement la voix de l'autrice dans la phrase cible ?
+Options : décrire, témoigner, prescrire, justifier, contester, autre, indéterminée.
+
+Réponds en quatre lignes selon ce format :
+Cadre = … | indice = « … »
+Position envers la contraception = … | indice = « … »
+Agentivité = … | agent précis = … | indice = « … »
+Fonction = … | indice = « … »

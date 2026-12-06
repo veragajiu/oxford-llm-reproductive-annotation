@@ -1,0 +1,4 @@
+Cadre = juridique | précision si autre = indéterminé
+Position envers l'exonération = favorable | indice = « aucun remboursement n'est exigible pendant toute grossesse médicalement constatée »
+Agentivité = personne concernée | agent précis = État ou institution | nommé ou inféré = inféré | indice = « aucun remboursement n'est exigible pendant toute grossesse médicalement constatée »
+Fonction = décrire | indice = « aucun remboursement n'est exigible pendant toute grossesse médicalement constatée »

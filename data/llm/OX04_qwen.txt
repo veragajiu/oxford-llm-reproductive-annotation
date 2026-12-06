@@ -1,0 +1,4 @@
+Cadre = autre | indice = « l'avortement doit rester l'exception »
+Position envers le recours à l’avortement = défavorable | indice = « doit rester l'exception, l'ultime recours pour des situations sans issue »
+Agentivité = personne concernée | agent précis = personne concernée | indice = « avec toute ma conviction »
+Fonction = justifier | indice = « Je le dis avec toute ma conviction »

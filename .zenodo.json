@@ -1,0 +1,12 @@
+{
+  "title": "Can LLMs Read Reproductive Discourse Historically? Human-Validated Annotation of French Texts, 1925–2025. Pilot study materials",
+  "upload_type": "dataset",
+  "description": "Code, human and LLM annotations, model outputs and documentation of a pilot comparing one human annotator with Qwen 2.5 (3B) on 29 French excerpts about maternité, avortement, grossesse, contraception and procréation (1925–2025). Presented at the Emerging Digital Methodologies Conference, Jesus College, University of Oxford, 18 November 2026. Full texts of copyrighted works are not included.",
+  "creators": [
+    {"name": "Gajiu, Vera", "affiliation": "University of Passau; University of Ferrara", "orcid": "0000-0003-0285-4352"}
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": ["digital humanities", "large language models", "annotation", "French", "reproductive discourse", "historical semantics", "human-in-the-loop"]
+}

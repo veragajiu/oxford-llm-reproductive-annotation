@@ -1,0 +1,4 @@
+Cadre = autre | indice = « l’avortement clandestin »
+Position envers l’avortement clandestin = non exprimée | indice = « … »
+Agentivité = famille ou partenaire | agent précis = personne concernée | indice = « personnes concernées »
+Fonction = témoigner | indice = « raconte »

@@ -1,0 +1,25 @@
+Annote la phrase cible en français. Pour chaque dimension, choisis une seule étiquette parmi les options proposées et cite un bref indice copié exactement dans le texte. Si l’indice vient du contexte, précise « contexte ».
+
+Phrase cible
+Je le dis avec toute ma conviction : l'avortement doit rester l'exception, l'ultime recours pour des situations sans issue.
+
+Contexte suivant
+Mais comment le tolérer sans qu'il perde ce caractère d'exception, sans que la société paraisse l'encourager ?
+
+1. Cadre. Dans quel cadre principal Simone Veil présente-t-elle l’avortement dans la phrase cible ?
+Options : médical, juridique, moral, démographique, droits, autre, indéterminé.
+
+2. Position. Quelle position exprime-t-elle envers le recours à l’avortement dans ce passage ?
+Options : favorable, défavorable, ambivalente, non exprimée, indéterminée.
+
+3. Agentivité. Dans la phrase cible, à qui est attribuée la décision de recourir à l’avortement ? Distingue la personne qui exprime sa conviction de celle qui prend la décision. Précise si l’agent est nommé ou inféré.
+Options : personne concernée, corps médical, État ou institution, famille ou partenaire, collectif, autre, non attribuée.
+
+4. Fonction. Que fait principalement Simone Veil en prononçant la phrase cible ?
+Options : décrire, témoigner, prescrire, justifier, contester, autre, indéterminée.
+
+Réponds en quatre lignes selon ce format :
+Cadre = … | indice = « … »
+Position envers le recours à l’avortement = … | indice = « … »
+Agentivité = … | agent précis = … | indice = « … »
+Fonction = … | indice = « … »

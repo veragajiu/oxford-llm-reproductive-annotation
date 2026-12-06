@@ -1,0 +1,13 @@
+# file tecnici
+.DS_Store
+__MACOSX/
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+
+# testi integrali, mai nel repository
+testi_originali/
+lavoro/
+corpus_protetto/
+*.rtf

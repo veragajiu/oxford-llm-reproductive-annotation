@@ -1,0 +1,4 @@
+re = autre | précision si autre = médical
+Position envers la grossesse = défavorable | indice = « Mes premières semaines de grossesse me fatiguaient et me creusaient les joues. »
+Agentivité = personne concernée | agent précis = moi | indice = « Mes premières semaines de grossesse me fatiguaient et me creusaient les joues. »
+Fonction = décrire | indice = « Mes premières semaines de grossesse me fatiguaient et me creusaient les joues. »

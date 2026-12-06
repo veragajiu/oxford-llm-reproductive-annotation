@@ -1,0 +1,4 @@
+Cadre = autre | indice = « médical, juridique, moral, démographique, droits, autre »
+Position envers l’avortement = défavorable | indice = « l’avortement »
+Agentivité = personne | agent précis = non attribuée | indice = « indéterminé »
+Fonction = contester | indice = « l’avortement »

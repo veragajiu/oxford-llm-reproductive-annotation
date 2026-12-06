@@ -1,0 +1,26 @@
+Annote la phrase cible en français.
+Choisis une seule étiquette par dimension.
+Pour chaque indice, copie un bref passage exact de la phrase.
+
+Phrase cible
+Mes premières semaines de grossesse me fatiguaient et me creusaient les joues.
+
+1. Cadre. Dans quel cadre principal la narratrice présente-t-elle la grossesse ?
+Options : médical, juridique, moral, démographique, droits, autre, indéterminé.
+Si tu choisis autre, précise le cadre.
+
+2. Position. Quelle position la narratrice exprime-t-elle envers sa grossesse dans cette phrase ?
+Options : favorable, défavorable, ambivalente, non exprimée, indéterminée.
+
+3. Agentivité. À quoi la phrase attribue-t-elle les actions « me fatiguaient » et « me creusaient les joues » ?
+Identifie le sujet qui accomplit ces actions et distingue-le de la personne qui les subit.
+Options : personne concernée, corps médical, État ou institution, famille ou partenaire, collectif, autre, non attribuée.
+
+4. Fonction. Que fait principalement la voix de la narratrice dans cette phrase ?
+Options : décrire, témoigner, prescrire, justifier, contester, autre, indéterminée.
+
+Réponds en quatre lignes selon ce format :
+Cadre = … | précision si autre = … | indice = « … »
+Position envers la grossesse = … | indice = « … »
+Agentivité = … | agent précis = … | indice = « … »
+Fonction = … | indice = « … »

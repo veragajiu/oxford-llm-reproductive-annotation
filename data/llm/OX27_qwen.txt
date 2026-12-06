@@ -1,0 +1,4 @@
+re = moral | indice = « condamné par l'Eglise »
+Position envers cette contraception = défavorable | indice = « condamné par l'Eglise »
+Agentivité = personne concernée | agent précis = femme | indice = « libère la femme de peurs séculaires »
+Fonction = justifier | indice = « - comme à l'homme, lui donne le droit »

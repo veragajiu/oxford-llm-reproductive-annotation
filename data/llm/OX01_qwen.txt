@@ -1,0 +1,4 @@
+Cadre = juridique | indice = « sans doute parce que la conviction que l'avortement est un infanticide n'a pas encore été assez affermie. »
+Position envers l'avortement = défavorable | indice = « sans doute parce que la conviction que l'avortement est un infanticide n'a pas encore été assez affermie. »
+Agentivité = non attribuée | agent précis = non attribuée | indice = « sans doute parce que la conviction que l'avortement est un infanticide n'a pas encore été assez affermie. »
+Fonction = justifier | indice = « sans doute parce que la conviction que l'avortement est un infanticide n'a pas encore été assez affermie. »

@@ -1,0 +1,4 @@
+Cadre = démographique | indice = « Les résultats sont excellents, surtout au point de vue de la lutte contre l'avortement et les pratiques anti-conceptionnelles. »
+Position envers les pratiques anti-conceptionnelles = favorable | indice = « Les résultats sont excellents, surtout au point de vue de la lutte contre l'avortement et les pratiques anti-conceptionnelles. »
+Agentivité = personne concernée | agent précis = non attribuée | indice = « Les résultats sont excellents, surtout au point de vue de la lutte contre l'avortement et les pratiques anti-conceptionnelles. »
+Fonction = décrire | indice = « Les résultats sont excellents, surtout au point de vue de la lutte contre l'avortement et les pratiques anti-conceptionnelles. »

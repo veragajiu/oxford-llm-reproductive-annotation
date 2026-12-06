@@ -1,0 +1,4 @@
+Cadre = juridique | indice = « La procréation médicalement assistée, alors interdite en France aux lesbiennes et aux femmes célibataires. »
+Position envers l'interdiction de la PMA = défavorable | indice = « La procréation médicalement assistée, alors interdite en France aux lesbiennes et aux femmes célibataires. »
+Agentivité = État ou institution | agent précis = État | nommé ou inféré = inféré | indice = « La procréation médicalement assistée, alors interdite en France aux lesbiennes et aux femmes célibataires. »
+Fonction = contester | indice = « La procréation médicalement assistée, alors interdite en France aux lesbiennes et aux femmes célibataires. »

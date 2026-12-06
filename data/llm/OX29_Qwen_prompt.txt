@@ -1,0 +1,29 @@
+Annote le passage cible en français.
+Choisis une seule étiquette par dimension.
+Pour chaque indice, copie un bref passage exact du texte fourni.
+Distingue ce qui est dit explicitement de ce qui est inféré.
+
+Passage cible
+Nous avons rendez-vous à l’Élysée pour discuter de la PMA. La procréation médicalement assistée, alors interdite en France aux lesbiennes et aux femmes célibataires.
+
+Phrase suivante pour comprendre les personnes concernées
+À celles qui construisent leur vie sans hommes.
+
+1. Cadre. Dans quel cadre principal le passage présente-t-il la PMA ?
+Options : médical, juridique, moral, démographique, droits, autre, indéterminé.
+
+2. Position. Quelle position la voix du texte exprime-t-elle envers l'interdiction de la PMA aux lesbiennes et aux femmes célibataires ?
+Options : favorable, défavorable, ambivalente, non exprimée, indéterminée.
+
+3. Agentivité. À qui le passage attribue-t-il l'interdiction de la PMA ?
+Indique si cet agent est nommé ou inféré. Si aucun agent n'est identifiable, réponds « non attribuée ».
+Options : personne concernée, corps médical, État ou institution, famille ou partenaire, collectif, autre, non attribuée.
+
+4. Fonction. Que fait principalement la voix du texte dans le passage cible ?
+Options : décrire, témoigner, prescrire, justifier, contester, autre, indéterminée.
+
+Réponds en quatre lignes selon ce format :
+Cadre = … | indice = « … »
+Position envers l'interdiction de la PMA = … | indice = « … »
+Agentivité = … | agent précis = … | nommé ou inféré = … | indice = « … »
+Fonction = … | indice = « … »

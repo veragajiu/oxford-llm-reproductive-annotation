@@ -1,0 +1,20 @@
+Réponds en français.
+Source : Assemblée nationale, 1er juillet 1967, débat sur la contraception.
+Oratrice : Jacqueline Thome-Patenôtre.
+Phrase à annoter : Mes chers collègues, aujourd'hui, enfin, le problème de la contraception n'est plus un sujet tabou pour plusieurs raisons : l'apparition de méthodes nouvelles de contraception a montré, plus encore que par le passé, l'esprit rétrograde de la loi du 31 juillet 1920 qui, en établissant une confusion totale entre l'avortement et la contraception, interdisait aux familles d'utiliser les possibilités nouvelles offertes par le développement des connaissances et de la science.
+
+Cadre : Dans quel cadre principal l’oratrice présente-t-elle la contraception dans cette phrase ?
+Choix : médical, juridique, moral, démographique, droits, autre, indéterminé.
+Position : Quelle position l’oratrice exprime-t-elle envers l’interdiction évoquée dans la phrase ?
+Choix : favorable, défavorable, ambivalente, non exprimée, indéterminée.
+Agentivité : À qui ou à quoi la phrase attribue-t-elle le pouvoir d’interdire ?
+Choix : personne concernée, corps médical, État ou institution, famille ou partenaire, collectif, autre, non attribuée.
+Fonction : Que fait principalement l’oratrice en prononçant cette phrase ?
+Choix : décrire, témoigner, prescrire, justifier, contester, autre, indéterminée.
+
+Choisis une seule étiquette par dimension. Cite un bref indice exact de la phrase pour chaque choix.
+Réponds en quatre lignes selon ce format :
+Cadre = … | indice = « … »
+Position = … | indice = « … »
+Agentivité = … | agent précis = … | indice = « … »
+Fonction = … | indice = « … »

@@ -1,0 +1,4 @@
+= démographique | indice = « La France a décidé de travailler pour la famille afin que celle-ci s’épanouisse et réalise l’œuvre splendide de procréation qui lui est confiée. »
+Position envers la procréation = favorable | indice = « réalise l’œuvre splendide de procréation qui lui est confiée. »
+Agentivité = famille | agent précis = famille ou partenaire | indice = « réalise l’œuvre splendide de procréation qui lui est confiée. »
+Fonction = décrire | indice = « réalise l’œuvre splendide de procréation qui lui est confiée. »

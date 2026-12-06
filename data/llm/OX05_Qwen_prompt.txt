@@ -1,0 +1,28 @@
+Annote la phrase cible en français. Pour chaque dimension, choisis une seule étiquette parmi les options proposées et cite un bref indice copié exactement dans le texte. Si l’indice vient du contexte, précise « contexte ».
+
+Contexte précédent
+Les désaccords sur la stratégie médiatique ne sont pas nouveaux.
+
+Phrase cible
+Les Histoires du MLF. racontent déjà les réticences d’une grande partie des féministes lorsque le manifeste des 343 pour l’avortement fut proposé en AG.
+
+Contexte suivant
+Une action qui s’appuyait et sur des stars, et sur les médias ?
+
+1. Cadre. Dans quel cadre principal Coffin présente-t-elle la proposition du manifeste pour l’avortement ? Si tu choisis « autre », précise le cadre en quelques mots.
+Options : médical, juridique, moral, démographique, droits, autre, indéterminé.
+
+2. Position. Quelle position Coffin, en tant que narratrice, exprime-t-elle envers l’avortement dans ce passage ? Tiens compte de la personne ou du groupe à qui sont attribuées les réticences et de leur objet.
+Options : favorable, défavorable, ambivalente, non exprimée, indéterminée.
+
+3. Agentivité. À qui la phrase attribue-t-elle l’action de proposer le manifeste ? Distingue qui avance la proposition de qui exprime des réticences. Précise l’agent et indique s’il est nommé ou inféré.
+Options : personne concernée, corps médical, État ou institution, famille ou partenaire, collectif, autre, non attribuée.
+
+4. Fonction. Que fait principalement Coffin dans la phrase cible ? Si tu choisis « autre », précise la fonction en quelques mots.
+Options : décrire, témoigner, prescrire, justifier, contester, autre, indéterminée.
+
+Réponds en quatre lignes selon ce format :
+Cadre = … | précision si autre = … | indice = « … »
+Position de Coffin envers l’avortement = … | indice = « … »
+Agentivité = … | agent précis = … | indice = « … »
+Fonction = … | précision si autre = … | indice = « … »

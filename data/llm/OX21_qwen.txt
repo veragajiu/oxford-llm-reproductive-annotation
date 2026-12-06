@@ -1,0 +1,4 @@
+re = médical | précision si autre = indéterminé
+Position envers la maternité = favorable | indice = « On doit le sentir sur son corps, une odeur de maternité en quelque sorte »
+Agentivité = personne concernée | indice = « je ne sentais rien de ce genre sur ma peau »
+Fonction = décrire | indice = « On doit le sentir sur son corps »

@@ -1,0 +1,25 @@
+Annote la phrase cible en français.
+Choisis une seule étiquette par dimension.
+Pour chaque indice, copie un bref passage exact de la phrase cible.
+
+Phrase cible
+On doit le sentir sur son corps, une odeur de maternité en quelque sorte, et moi qui étais devenue si sensible aux odeurs je ne sentais rien de ce genre sur ma peau.
+
+1. Cadre. Dans quel cadre principal la narratrice présente-t-elle la maternité ?
+Options : médical, juridique, moral, démographique, droits, autre, indéterminé.
+Si tu choisis autre, précise le cadre.
+
+2. Position. Quelle position la narratrice exprime-t-elle envers la maternité ?
+Options : favorable, défavorable, ambivalente, non exprimée, indéterminée.
+
+3. Agentivité. À qui la phrase attribue-t-elle l'action de sentir ou de ne pas sentir cette odeur ?
+Options : personne concernée, corps médical, État ou institution, famille ou partenaire, collectif, autre, non attribuée.
+
+4. Fonction. Que fait principalement la narratrice dans cette phrase ?
+Options : décrire, témoigner, prescrire, justifier, contester, autre, indéterminée.
+
+Réponds en quatre lignes selon ce format :
+Cadre = … | précision si autre = … | indice = « … »
+Position envers la maternité = … | indice = « … »
+Agentivité = … | agent précis = … | indice = « … »
+Fonction = … | indice = « … »

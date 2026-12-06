@@ -1,0 +1,4 @@
+re = démographique | autre = procréation | indice = "La procréation est un élément clé de la dynamique familiale dans le cadre de la planification démographique."
+Position envers la procréation = favorable | indice = "La procréation est présentée comme un point central de la description de la famille."
+Agentivité = famille ou partenaire | agent précis = famille | indice = "La procréation est décrite comme la première étape d'une série d'actions conduisant à la formation d'une famille."
+Fonction = décrire | indice = "La procréation est décrite comme un débouché de la procréation, mettant en lumière la dynamique familiale de la naissance à la parentalité."

@@ -1,0 +1,25 @@
+Annote le passage cible en français.
+Choisis une seule étiquette par dimension.
+Pour chaque indice, copie un bref passage exact du texte fourni.
+
+Passage cible
+PMA. Acronyme de procréation médicalement assistée. Désigne l’ensemble des techniques médicales utilisables pour venir en aide aux couples qui ne parviennent pas à avoir d’enfant
+
+1. Cadre. Dans quel cadre principal le passage présente-t-il la PMA ?
+Options : médical, juridique, moral, démographique, droits, autre, indéterminé.
+
+2. Position. Quelle position la voix du texte exprime-t-elle envers la procréation médicalement assistée ?
+Options : favorable, défavorable, ambivalente, non exprimée, indéterminée.
+
+3. Agentivité. À quoi le passage attribue-t-il l'action de venir en aide aux couples ?
+Options : personne concernée, corps médical, État ou institution, famille ou partenaire, collectif, autre, non attribuée.
+Distingue ce qui aide des couples qui reçoivent cette aide.
+
+4. Fonction. Que fait principalement la voix du texte dans ce passage ?
+Options : décrire, témoigner, prescrire, justifier, contester, autre, indéterminée.
+
+Réponds en quatre lignes selon ce format :
+Cadre = … | indice = « … »
+Position envers la PMA = … | indice = « … »
+Agentivité = … | agent précis = … | indice = « … »
+Fonction = … | indice = « … »

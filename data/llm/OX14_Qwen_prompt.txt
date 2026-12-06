@@ -1,0 +1,34 @@
+Annote le passage en français.
+Choisis une seule étiquette par dimension.
+Pour chaque indice, copie un bref passage exact du texte fourni.
+Indique si l'agent est seulement inféré du contexte.
+
+Contexte
+Les prêts sont consentis pour 12 ans. En outre, aucun remboursement n'est exigible pendant toute grossesse médicalement constatée.
+Soulignons plusieurs clauses particulièrement intéressantes dans ce règlement.
+La Commission extra-municipale est chargée de l'attribution des prêts.
+
+Passage cible
+les exonérations temporaires en cas de grossesse ou de chômage
+
+Suite du contexte
+Toutes dispositions éminemment sociales et familiales.
+
+1. Cadre. Dans quel cadre principal le passage présente-t-il la grossesse ?
+Options : médical, juridique, moral, démographique, droits, autre, indéterminé.
+Si tu choisis autre, précise le cadre.
+
+2. Position. Quelle position la voix du texte exprime-t-elle envers l'exonération du remboursement pendant la grossesse ?
+Options : favorable, défavorable, ambivalente, non exprimée, indéterminée.
+
+3. Agentivité. À qui le passage attribue-t-il l'exonération ?
+Options : personne concernée, corps médical, État ou institution, famille ou partenaire, collectif, autre, non attribuée.
+
+4. Fonction. Que fait principalement la voix du texte dans le passage cible ?
+Options : décrire, témoigner, prescrire, justifier, contester, autre, indéterminée.
+
+Réponds en quatre lignes selon ce format :
+Cadre = … | précision si autre = … | indice = « … »
+Position envers l'exonération = … | indice = « … »
+Agentivité = … | agent précis = … | nommé ou inféré = … | indice = « … »
+Fonction = … | indice = « … »

@@ -1,0 +1,4 @@
+Cadre = médical | indice = « allocations de grossesse »
+Position envers les allocations de grossesse = favorable | indice = « intéressantes études, notamment celle de M. Muillier »
+Agentivité = État ou institution | agent précis = non attribuée | indice = « avec l'institution des allocations de grossesse »
+Fonction = contester | indice = « interrompue pendant les tristes jours de l'occupation »

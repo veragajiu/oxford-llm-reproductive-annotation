@@ -1,0 +1,4 @@
+re = démographique | indice = « Ce projet réformera, en outre, le régime de l'allocation maternité et les conditions d'attribution des prêts aux jeunes ménages. »
+Position envers la réforme de l'allocation maternité = favorable | indice = « Ce projet réformera, en outre, le régime de l'allocation maternité et les conditions d'attribution des prêts aux jeunes ménages. »
+Agentivité = État ou institution | indice = « Ce projet réformera, en outre, le régime de l'allocation maternité et les conditions d'attribution des prêts aux jeunes ménages. »
+Fonction = décrire | indice = « Ce projet réformera, en outre, le régime de l'allocation maternité et les conditions d'attribution des prêts aux jeunes ménages. »

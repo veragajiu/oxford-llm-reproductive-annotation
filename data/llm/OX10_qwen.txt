@@ -1,0 +1,4 @@
+Cadre = médical | indice = « La contraception, je le reconnais, enregistre des échecs ; il en sera ainsi pendant quelques années encore mais ces échecs diminueront à mesure que progressera la science médicale dans ce domaine. »
+Position envers la contraception = favorable | indice = « diminueront à mesure que progressera la science médicale dans ce domaine. »
+Agentivité = personne concernée | agent précis = non attribuée | indice = « diminueront à mesure que progressera la science médicale dans ce domaine. »
+Fonction = justifier | indice = « diminueront à mesure que progressera la science médicale dans ce domaine. »
