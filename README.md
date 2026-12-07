@@ -4,6 +4,8 @@
 
 Vera Gajiu (University of Passau · University of Ferrara)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24919485.svg)](https://doi.org/10.5281/zenodo.24919485)
+
 This repository documents the pilot presented at the *Emerging Digital Methodologies Conference* (Jesus College, University of Oxford, 18 November 2026). The pilot asks whether a small local language model can annotate French reproductive discourse in a historically informed way, by comparing its labels with those of a human annotator.
 
 ## Design
@@ -94,4 +96,4 @@ Code in `code/` is released under the MIT licence (`LICENSE`). Annotations, mode
 
 ## How to cite
 
-See `CITATION.cff`. A DOI will be added after the first release is archived on Zenodo.
+The materials are archived on Zenodo. To cite them, use the DOI [10.5281/zenodo.24919485](https://doi.org/10.5281/zenodo.24919485), which covers all versions and resolves to the latest one. Version 1.0.0 has the DOI [10.5281/zenodo.24919486](https://doi.org/10.5281/zenodo.24919486). Citation metadata are in `CITATION.cff`.
